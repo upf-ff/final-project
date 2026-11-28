@@ -1,0 +1,11 @@
+name: final_project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - setuptools
+  - libblas=*=*openblas
+  - pandas=2.2
+  - matplotlib=3.10
+  - ipykernel
